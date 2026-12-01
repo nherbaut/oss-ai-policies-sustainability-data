@@ -1,8 +1,8 @@
 submissions:
-- active: true
+- active: false
   assignment_archived_at: null
   id: dccf19e0-152f-5597-9937-c3e88de050ae
   session_archived_at: null
   superseded_by: null
-  withdrawn_at: null
+  withdrawn_at: '2026-12-01T13:36:45.059762+00:00'
 version: 1
