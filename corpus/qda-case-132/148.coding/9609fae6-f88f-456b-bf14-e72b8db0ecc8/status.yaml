@@ -3,6 +3,12 @@ submissions:
   assignment_archived_at: null
   id: dccf19e0-152f-5597-9937-c3e88de050ae
   session_archived_at: null
-  superseded_by: null
+  superseded_by: 5d8bd3de-9050-532e-96fc-24878a349549
   withdrawn_at: '2026-12-01T13:36:45.059762+00:00'
+- active: true
+  assignment_archived_at: null
+  id: 5d8bd3de-9050-532e-96fc-24878a349549
+  session_archived_at: null
+  superseded_by: null
+  withdrawn_at: null
 version: 1
