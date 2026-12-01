@@ -1,0 +1,95 @@
+annotations:
+- codes:
+  - 59cd055d-0579-5b0f-bfc3-af5851768b7b
+  - b5cc0904-0ce4-5526-97e7-43056a6b7b54
+  end: 3688
+  id: 48a8fcc1-6631-4b34-b3a6-fbb2c7579ea0
+  memo: ''
+  selected_text: 'Sustainable and maintainable
+
+
+    Nura should have maintainable code and packages. When patching software to fix
+    builds or to fit our needs, we attempt to upstream everything that makes sense.
+    [Device specific](/wiki/Device_specific_package "Device specific package") code
+    and configuration should be minimal.'
+  start: 3383
+- codes:
+  - 2a7965ce-3d9b-5b47-844a-f61c2e16e376
+  end: 6077
+  id: bb850882-f275-4130-97e2-244088d5f45e
+  memo: ''
+  selected_text: 'Reliable
+
+
+    Updates should not break Nura on the [stable channel](https://nura.eco/blog/2020/05/31/three-years/#stable-release-channel).
+    Long term, it would be great to allow users to recover from failed updates.'
+  start: 5867
+- codes:
+  - 1ba16264-d053-5785-bd90-3430f1af3c5d
+  end: 6540
+  id: 40e24fff-54ff-4777-8037-0f69fb801ffa
+  memo: ''
+  selected_text: 'Privacy friendly
+
+
+    ##### Encryption
+
+
+    The user''s data should be protected with encryption unless they explicitly choose
+    to use an unencrypted communication channel. Full disk encryption has been implemented
+    since day one in Nura.
+
+
+    Long term, we should push towards integrating and preferring end-to-end encrypted
+    communication.'
+  start: 6215
+- codes:
+  - 85140496-29fa-51d3-9a81-90b4baf0edad
+  end: 7793
+  id: f87ac881-f747-45f3-9f29-e8d238f3f46c
+  memo: ''
+  selected_text: 'In Nura, we aim to build generic software solutions (programs, apps,
+    ...), which can be adapted by other distributions if they choose to do so. Branding
+    should be optional and sane patches to make our software work better on other
+    systems should be accepted.
+
+
+    This benefits the user, as it is easier for them to switch between distributions.
+    Also it makes development easier, because instead of each project developing their
+    own solution for certain problems, we can work together.'
+  start: 7312
+case:
+  key: qda-case-262
+  metadata:
+    attributes: []
+    caseid: 262
+    date: '2026-11-05 22:19:55'
+    memo: 'Project case for dataset entry: postmarketOS
+
+      Documents grouped by dataset label; no analytical classification implied.'
+    name: postmarketOS
+    owner: NicolasH
+  name: postmarketOS
+codebook:
+  base: b254df4c-9bd1-5479-b4d2-468eed18f225
+  hash: 0cc78fca194f21afc42eed6c2dc22a86df869a8f0ca6066ed313fb2f8049287c
+  path: codebook/coders/9609fae6-f88f-456b-bf14-e72b8db0ecc8/0cc78fca194f21afc42eed6c2dc22a86df869a8f0ca6066ed313fb2f8049287c.yaml
+coder:
+  id: 9609fae6-f88f-456b-bf14-e72b8db0ecc8
+  name: NIcolas Herbaut
+created: '2026-12-01T14:16:33.928810+00:00'
+document:
+  hash: e221bb415ac8f57d1e6fcb0dc9e51b9061c3a8c73875de481c2dedd07191130f
+  id: qda-source-310@qda-case-262
+  path: corpus/qda-case-262/310.txt
+document_outcomes: []
+id: b8f4d4e7-a169-5213-b6e2-9e7a2c25fc6f
+instructions:
+  content:
+    guidelines: []
+    research_questions: []
+    version: 1
+  id: d2d09a6d-225d-5ed5-a9fa-cf08fd38d8a1
+no_findings: false
+offset_encoding: UTF-16
+version: 1

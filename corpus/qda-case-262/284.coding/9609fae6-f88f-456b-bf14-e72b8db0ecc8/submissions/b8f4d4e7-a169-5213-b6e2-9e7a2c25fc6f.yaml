@@ -1,0 +1,133 @@
+annotations:
+- codes:
+  - c4e3d82e-d332-5366-a7c5-aeffdd0f9ea1
+  end: 4747
+  id: cd676c8e-e5f8-4556-b485-b64c6b6e3895
+  memo: catchall ethical concen
+  selected_text: 'AI tools have several ethical issues. '
+  start: 4709
+- codes:
+  - ac13d4ef-5ba9-5d59-8386-2dfe9fde8745
+  - 6b9ae83f-f282-55b8-856d-55cdf1b30a8a
+  end: 4831
+  id: d403b26b-7a55-4369-bae7-416742e91156
+  memo: basic resource sus warning
+  selected_text: hey require an unreasonable amount of energy[^1] and water[^2] to
+    build and operate
+  start: 4748
+- codes:
+  - b32898e5-16d2-40d3-a773-99d34b99b6bd
+  end: 4929
+  id: 6e5c9c09-a791-41e9-a0b5-7cbbadb13be4
+  memo: ''
+  selected_text: their models are built in part with heavily exploited workers in
+    unacceptable working conditions
+  start: 4833
+- codes:
+  - 0bc4eca5-4666-4576-a65a-1b00d7de7e14
+  end: 5015
+  id: e8d61234-5500-4921-90dd-c87587defd97
+  memo: original creators are not compensated
+  selected_text: without consent from or compensation for creators of the source material
+  start: 4943
+- codes:
+  - 95d546d7-1a28-5011-9827-135db56fcce6
+  end: 5237
+  id: e4963a0d-622c-4430-af4f-4549580f23b2
+  memo: with the use of LLM, it's easier to try to hack FLOSS-based infra
+  selected_text: causing DDoS attacks against FOSS infrastructure in the process[^5]
+    (which in turn force the deployment of challenge-based protections and increase
+    cost and complexity of self-hosting for everybody[^6])
+  start: 5035
+- codes:
+  - 3b977c7f-706c-460f-b639-a3a0bb720799
+  end: 5290
+  id: 5ce30101-543e-4271-8aed-1230847bb94c
+  memo: ''
+  selected_text: undermine labor
+  start: 5275
+- codes:
+  - 08c7c55a-f225-5023-9c22-83fd386c3bde
+  - 3b977c7f-706c-460f-b639-a3a0bb720799
+  end: 5290
+  id: 959ba896-9df5-47f4-a8d5-d0be9e3fda1a
+  memo: ''
+  selected_text: undermine labor
+  start: 5275
+- codes:
+  - 6f019972-3ea2-4887-8be4-d516eba23060
+  end: 5315
+  id: 29689278-c388-4445-ad42-deec14e5c347
+  memo: ''
+  selected_text: justify layoffs[^7].
+  start: 5295
+- codes:
+  - f0b387f4-6129-541a-9043-08352164dfd3
+  - fde7a31d-d03a-5d50-8aa5-b9fa307b00f8
+  - 644db4fc-3d94-59ee-a2a7-a47d3e382582
+  end: 5490
+  id: a0143466-6c2e-4527-a636-125a34199e2c
+  memo: ''
+  selected_text: authors making use of generative AI tools oftentimes increase the
+    maintainer burden
+  start: 5407
+- codes:
+  - 59cd055d-0579-5b0f-bfc3-af5851768b7b
+  end: 5828
+  id: 178d1081-c9c3-4ac6-a800-7907e8950dfe
+  memo: maintainers have a hard time doing this
+  selected_text: 'Understanding completely how the code in their contribution works.
+
+
+    - Describing the change accurately in the commit message.
+
+
+    - Testing the contribution and ensuring it works as described.
+
+
+    - Making sure their patches are unlikely to introduce bugs, especially security
+    bugs.'
+  start: 5552
+- codes:
+  - 8860ce16-5aba-48be-9ab7-508038209d20
+  end: 5915
+  id: 19a53f13-02aa-45fe-815d-fed7359d1588
+  memo: ''
+  selected_text: Not violating copyright (such as software licenses, creative commons
+    or any other).
+  start: 5832
+case:
+  key: qda-case-262
+  metadata:
+    attributes: []
+    caseid: 262
+    date: '2026-11-05 22:19:55'
+    memo: 'Project case for dataset entry: postmarketOS
+
+      Documents grouped by dataset label; no analytical classification implied.'
+    name: postmarketOS
+    owner: NicolasH
+  name: postmarketOS
+codebook:
+  base: b254df4c-9bd1-5479-b4d2-468eed18f225
+  hash: 0cc78fca194f21afc42eed6c2dc22a86df869a8f0ca6066ed313fb2f8049287c
+  path: codebook/coders/9609fae6-f88f-456b-bf14-e72b8db0ecc8/0cc78fca194f21afc42eed6c2dc22a86df869a8f0ca6066ed313fb2f8049287c.yaml
+coder:
+  id: 9609fae6-f88f-456b-bf14-e72b8db0ecc8
+  name: NIcolas Herbaut
+created: '2026-12-01T14:16:33.928810+00:00'
+document:
+  hash: de3d4800ca4b52a0d2f8fff77944cff3d6d8e5d1fac3f1a0f942439a91699356
+  id: qda-source-284@qda-case-262
+  path: corpus/qda-case-262/284.txt
+document_outcomes: []
+id: b8f4d4e7-a169-5213-b6e2-9e7a2c25fc6f
+instructions:
+  content:
+    guidelines: []
+    research_questions: []
+    version: 1
+  id: d2d09a6d-225d-5ed5-a9fa-cf08fd38d8a1
+no_findings: false
+offset_encoding: UTF-16
+version: 1
