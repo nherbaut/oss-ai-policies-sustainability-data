@@ -1,0 +1,54 @@
+annotations:
+- codes:
+  - 85140496-29fa-51d3-9a81-90b4baf0edad
+  - 76d2ee81-91c6-5b55-877f-a9032f1805da
+  - 655e8512-71da-5884-8ed9-c6f30fd9c2b2
+  end: 526
+  id: 88254d9e-bc77-49d6-9362-257cd4878b9c
+  memo: ''
+  selected_text: 'The web is for all humanity.
+
+    - The web is designed for the good of its users.'
+  start: 449
+- codes:
+  - 95d546d7-1a28-5011-9827-135db56fcce6
+  end: 564
+  id: 7b230981-2949-48a6-8b21-6225a8843e3f
+  memo: ''
+  selected_text: The web must be safe for its users.
+  start: 529
+case:
+  key: qda-case-13
+  metadata:
+    attributes: []
+    caseid: 13
+    date: '2026-11-05 22:19:55'
+    memo: 'Project case for dataset entry: W3C
+
+      Documents grouped by dataset label; no analytical classification implied.'
+    name: W3C
+    owner: NicolasH
+  name: W3C
+codebook:
+  base: b254df4c-9bd1-5479-b4d2-468eed18f225
+  hash: f7d768e8e1a23e5ba3927b36af5d989b0a706915bc1c41575ee587e9d69b171d
+  path: codebook/coders/9609fae6-f88f-456b-bf14-e72b8db0ecc8/f7d768e8e1a23e5ba3927b36af5d989b0a706915bc1c41575ee587e9d69b171d.yaml
+coder:
+  id: 9609fae6-f88f-456b-bf14-e72b8db0ecc8
+  name: NIcolas Herbaut
+created: '2026-12-01T14:35:34.378218+00:00'
+document:
+  hash: 67a04d4ac426023859cfb16605bf4079000e684e7fd8566724b1db57209bd2f7
+  id: qda-source-304@qda-case-13
+  path: corpus/qda-case-13/304.txt
+document_outcomes: []
+id: 7cef73a3-fd0d-508b-8765-3e64f690b067
+instructions:
+  content:
+    guidelines: []
+    research_questions: []
+    version: 1
+  id: d2d09a6d-225d-5ed5-a9fa-cf08fd38d8a1
+no_findings: false
+offset_encoding: UTF-16
+version: 1

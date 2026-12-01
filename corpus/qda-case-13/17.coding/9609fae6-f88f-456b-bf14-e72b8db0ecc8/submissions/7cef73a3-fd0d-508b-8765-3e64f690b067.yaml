@@ -1,0 +1,101 @@
+annotations:
+- codes:
+  - 8860ce16-5aba-48be-9ab7-508038209d20
+  end: 5014
+  id: 3a76c2f8-f9d2-48e3-8e53-f1b3dc57c81f
+  memo: ''
+  selected_text: First, there is a possibility of copyright infringement. As LLMs
+    may be trained on copyrighted materials, even well-meaning contributions could
+    create associated liability.
+  start: 4842
+- codes:
+  - 0bc4eca5-4666-4576-a65a-1b00d7de7e14
+  end: 5182
+  id: 1487918b-5485-4e13-8fda-79e9fcf70536
+  memo: ''
+  selected_text: There could also be security risks. Providing Member Confidential
+    information to LLMs could result in data leakage (we suggest particular caution
+    with free products).
+  start: 5016
+- codes:
+  - b1dd27ee-4ada-4010-93c2-0826db0eac0d
+  end: 6316
+  id: 3fd6e914-fcbb-46ed-ab4f-15b5d68c989a
+  memo: ''
+  selected_text: 'Verbosity is a possible issue too. At W3C, we’ve always exchanged
+    lengthy arguments, but if we automate writing them we could end up with more text
+    that is less intentional and less meaningful. This can result in “second-hand
+    burdening” that can thwart our community’s effectiveness.
+
+
+    W3C has a long tradition of scribing discussions manually. It lets us take a step
+    back, and reflect on and interpret how a room understood a discussion. Fully outsourcing
+    this to LLMs risks losing that tradition, and introduces risks of misattribution,
+    biased attribution, factual incorrectness, and increase of minute length with
+    irrelevancies.'
+  start: 5686
+- codes:
+  - b1dd27ee-4ada-4010-93c2-0826db0eac0d
+  end: 5969
+  id: 54f77440-6350-4d53-a3c1-620e190948f4
+  memo: ''
+  selected_text: Verbosity is a possible issue too. At W3C, we’ve always exchanged
+    lengthy arguments, but if we automate writing them we could end up with more text
+    that is less intentional and less meaningful. This can result in “second-hand
+    burdening” that can thwart our community’s effectiveness.
+  start: 5686
+- codes:
+  - b1dd27ee-4ada-4010-93c2-0826db0eac0d
+  end: 5969
+  id: adade5fe-2322-4b84-af09-afa725d75942
+  memo: ''
+  selected_text: s.
+  start: 5967
+- codes:
+  - 6b9ae83f-f282-55b8-856d-55cdf1b30a8a
+  - ac13d4ef-5ba9-5d59-8386-2dfe9fde8745
+  end: 6786
+  id: 614b9ab9-44c1-413f-9ba2-6dd68ceee044
+  memo: ''
+  selected_text: Lastly, there is a climate impact. Production and usage of LLMs has
+    a climate footprint (including energy and water use) that is disproportionately
+    high, when compared to the production and usage of alternatives, such as manually
+    writing text. As the web platform is built with [commitment to sustainability
+    in mind](https://www.w3.org/TR/ethical-web-principles/#sustainable), it is worth
+    considering this in the tools we use while developing the platform’s standards.
+  start: 6318
+case:
+  key: qda-case-13
+  metadata:
+    attributes: []
+    caseid: 13
+    date: '2026-11-05 22:19:55'
+    memo: 'Project case for dataset entry: W3C
+
+      Documents grouped by dataset label; no analytical classification implied.'
+    name: W3C
+    owner: NicolasH
+  name: W3C
+codebook:
+  base: b254df4c-9bd1-5479-b4d2-468eed18f225
+  hash: f7d768e8e1a23e5ba3927b36af5d989b0a706915bc1c41575ee587e9d69b171d
+  path: codebook/coders/9609fae6-f88f-456b-bf14-e72b8db0ecc8/f7d768e8e1a23e5ba3927b36af5d989b0a706915bc1c41575ee587e9d69b171d.yaml
+coder:
+  id: 9609fae6-f88f-456b-bf14-e72b8db0ecc8
+  name: NIcolas Herbaut
+created: '2026-12-01T14:35:34.378218+00:00'
+document:
+  hash: 5c596481219c2a4b4e4e35c3dccbaeeeb2466c365fcf02e8ff93851835880309
+  id: qda-source-17@qda-case-13
+  path: corpus/qda-case-13/17.txt
+document_outcomes: []
+id: 7cef73a3-fd0d-508b-8765-3e64f690b067
+instructions:
+  content:
+    guidelines: []
+    research_questions: []
+    version: 1
+  id: d2d09a6d-225d-5ed5-a9fa-cf08fd38d8a1
+no_findings: false
+offset_encoding: UTF-16
+version: 1

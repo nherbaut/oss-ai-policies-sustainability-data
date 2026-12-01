@@ -1,0 +1,161 @@
+annotations:
+- codes:
+  - c4e3d82e-d332-5366-a7c5-aeffdd0f9ea1
+  - 655e8512-71da-5884-8ed9-c6f30fd9c2b2
+  end: 2215
+  id: 90ec54c3-f7ce-4946-962e-9e20a4b9f557
+  memo: ''
+  selected_text: The web should be a platform that helps people and provides a positive
+    social benefit. As we continue to evolve the web platform, we must therefore consider
+    the consequences of our work. The following document sets out ethical principles
+    that will drive W3C's continuing work in this direction.
+  start: 1921
+- codes:
+  - 08c7c55a-f225-5023-9c22-83fd386c3bde
+  - 85140496-29fa-51d3-9a81-90b4baf0edad
+  - 76d2ee81-91c6-5b55-877f-a9032f1805da
+  - c4e3d82e-d332-5366-a7c5-aeffdd0f9ea1
+  end: 4853
+  id: 2eb66eb8-66ad-4364-9622-f58c16a21974
+  memo: ''
+  selected_text: It has been, and should continue to be, designed to enable communication
+    and knowledge-sharing for everyone. In order for the web to continue to be beneficial
+    to society, we need to consider the ethical implications of our work when we build
+    web technologies, applications, and sites.
+  start: 4569
+- codes:
+  - c4e3d82e-d332-5366-a7c5-aeffdd0f9ea1
+  - 76d2ee81-91c6-5b55-877f-a9032f1805da
+  - 85140496-29fa-51d3-9a81-90b4baf0edad
+  - 655e8512-71da-5884-8ed9-c6f30fd9c2b2
+  - 1ba16264-d053-5785-bd90-3430f1af3c5d
+  end: 5432
+  id: 830dc67c-463f-4098-84ca-47c2c3590963
+  memo: catchall
+  selected_text: We strive to maintain a strong ethical framework as a differentiator
+    for the web platform, for example an emphasis on [internationalization](https://www.w3.org/International/),
+    [accessibility](https://www.w3.org/WAI/), [privacy](https://www.w3.org/Privacy/),
+    and [security](https://www.w3.org/Security/).
+  start: 5128
+- codes:
+  - a35c46b6-e988-5f01-bb2a-5b47efb79172
+  - 644db4fc-3d94-59ee-a2a7-a47d3e382582
+  - c4e3d82e-d332-5366-a7c5-aeffdd0f9ea1
+  end: 6960
+  id: c71199b7-f44d-4fae-a6e8-6098b8abff50
+  memo: ''
+  selected_text: The web should also support human rights, dignity, and personal agency.
+    We need to put internationally recognized human rights at the core of the web
+    platform \[[UDHR](#bib-udhr "Universal Declaration of Human Rights")\]. We can
+    reinforce this approach by promoting ethical thinking across the web industry.
+  start: 6653
+- codes:
+  - 76d2ee81-91c6-5b55-877f-a9032f1805da
+  - 85140496-29fa-51d3-9a81-90b4baf0edad
+  - 655e8512-71da-5884-8ed9-c6f30fd9c2b2
+  end: 9691
+  id: 447bb832-f46f-4bcd-bae0-d5d21d390f18
+  memo: high level-catchall
+  selected_text: '2.2 The web does not cause harm to society
+
+
+    When we are adding a feature or technology to the web, we will work to prevent
+    or mitigate any harm it might cause society or groups, especially to vulnerable
+    people. We consider a range of threat models that account for abuse scenarios
+    at different scales, from societal to interpersonal. We will prioritize potential
+    benefits for web users over potential benefits to web developers, content providers,
+    user agents, advertisers, or others in the ecosystem, in line with the [priority
+    of constituencies](https://www.w3.org/TR/design-principles/#priority-of-constituencies).
+    We commit to learning about and understanding diverse perspectives, and will strive
+    to reflect a respect for that diversity in the designs we produce, so that our
+    designs properly respect the interests and views of all of the people who might
+    be affected by them.'
+  start: 8810
+- codes:
+  - b1dd27ee-4ada-4010-93c2-0826db0eac0d
+  end: 10242
+  id: 0407bef6-b25c-44c0-94e0-efebc15962f9
+  memo: ''
+  selected_text: '2.3 The web supports healthy community and debate
+
+
+    We are building technologies and platforms for distributing ideas, for virtual
+    interaction, and for mass collaboration on any topic. While those tools can be
+    used for good, they can also be used for spreading misinformation, revealing private
+    personal information (doxing), harassment, and persecution. We will consider these
+    risks in the work we do, and will build web technologies and platforms that respect
+    individuals'' rights and provide features to empower them against dangers like
+    these.'
+  start: 9697
+- codes:
+  - a35c46b6-e988-5f01-bb2a-5b47efb79172
+  end: 13556
+  id: 52c2eda2-1eb8-4055-9cb5-de3c4c2ce634
+  memo: ''
+  selected_text: '2.7 The web makes it possible to verify information
+
+
+    Society relies on the integrity of public information. We have a responsibility
+    to build web technologies to counter attempts to mislead, deliberate or inadvertent,
+    and to maintain the integrity of information for public good. The public needs
+    verifiable source and context information to recognize trustworthy web publishers
+    and content. The concept of origin and [its relationship with information sources](https://www.w3.org/2001/tag/doc/distributed-content/)
+    are core to the web''s security model.
+
+
+    ### 2.8 The web enhances individuals'' control and power
+
+
+    We recognize that web technologies can be used to manipulate and deceive people,
+    complicate isolation, and encourage addictive behaviors. We seek to mitigate against
+    these potential abuses and [patterns](https://en.wikipedia.org/wiki/Dark_pattern)
+    when creating new technologies and platforms, and avoid introducing technologies
+    that increase the chance of people being harmed in this way. We aim to reduce
+    centralization in web architecture, minimizing single points of failure and single
+    points of control. We will also build web technologies for individual developers
+    as well as for developers at large companies and organizations. The web should
+    enable do-it-yourself developers.'
+  start: 12261
+- codes:
+  - 0c463b33-30f9-52fe-a8ef-db5bf14a8bc8
+  end: 14312
+  id: 44e215a2-24c7-4721-9b1a-ce502b9bc41e
+  memo: ''
+  selected_text: reducing electronic waste by maximizing the lifespan of physical
+    devices through backwards compatibility.
+  start: 14207
+case:
+  key: qda-case-13
+  metadata:
+    attributes: []
+    caseid: 13
+    date: '2026-11-05 22:19:55'
+    memo: 'Project case for dataset entry: W3C
+
+      Documents grouped by dataset label; no analytical classification implied.'
+    name: W3C
+    owner: NicolasH
+  name: W3C
+codebook:
+  base: b254df4c-9bd1-5479-b4d2-468eed18f225
+  hash: f7d768e8e1a23e5ba3927b36af5d989b0a706915bc1c41575ee587e9d69b171d
+  path: codebook/coders/9609fae6-f88f-456b-bf14-e72b8db0ecc8/f7d768e8e1a23e5ba3927b36af5d989b0a706915bc1c41575ee587e9d69b171d.yaml
+coder:
+  id: 9609fae6-f88f-456b-bf14-e72b8db0ecc8
+  name: NIcolas Herbaut
+created: '2026-12-01T14:35:34.378218+00:00'
+document:
+  hash: ac13d7754a98a6b36862a8e6383f41b0f2a69896dab56362cad3205fdcf9d283
+  id: qda-source-303@qda-case-13
+  path: corpus/qda-case-13/303.txt
+document_outcomes: []
+id: 7cef73a3-fd0d-508b-8765-3e64f690b067
+instructions:
+  content:
+    guidelines: []
+    research_questions: []
+    version: 1
+  id: d2d09a6d-225d-5ed5-a9fa-cf08fd38d8a1
+no_findings: false
+offset_encoding: UTF-16
+version: 1
