@@ -1,0 +1,56 @@
+annotations:
+- codes:
+  - de0ba345-0c14-5cdb-9594-d58e42f55232
+  - b1dd27ee-4ada-4010-93c2-0826db0eac0d
+  end: 2350
+  id: 541f4297-7f6a-4c2f-b099-5152e64fd26c
+  memo: ''
+  selected_text: Of course, Gentoo is more than *just* software. It is also a community
+    around the distribution. Gentoo benefits from around 250 developers and *thousands*
+    of users, many of which are experts in their fields
+  start: 2144
+- codes:
+  - 9ad29276-04e2-596b-9287-e516ab1f0844
+  - 655e8512-71da-5884-8ed9-c6f30fd9c2b2
+  end: 2555
+  id: cb92c2ca-76c8-4f19-bd05-06300671e9b5
+  memo: is one is for customers, not sure if it's sustainability though
+  selected_text: 'The distribution project provides the means for the users to enjoy
+    Gentoo: documentation, infrastructure, release engineering, software porting,
+    quality assurance, security followup, hardening, and more.'
+  start: 2352
+case:
+  key: qda-case-203
+  metadata:
+    attributes: []
+    caseid: 203
+    date: '2026-11-05 22:19:55'
+    memo: 'Project case for dataset entry: Gentoo
+
+      Documents grouped by dataset label; no analytical classification implied.'
+    name: Gentoo
+    owner: NicolasH
+  name: Gentoo
+codebook:
+  base: b254df4c-9bd1-5479-b4d2-468eed18f225
+  hash: 419e5b562f5a5fa61ed279759418a522bfd1d514df7fdd60574a0d9fedde40bf
+  path: codebook/coders/9609fae6-f88f-456b-bf14-e72b8db0ecc8/419e5b562f5a5fa61ed279759418a522bfd1d514df7fdd60574a0d9fedde40bf.yaml
+coder:
+  id: 9609fae6-f88f-456b-bf14-e72b8db0ecc8
+  name: NIcolas Herbaut
+created: '2026-12-01T13:56:40.134610+00:00'
+document:
+  hash: 167a22bf3840a988149f99f8172d12f5ecf0feedb817b71d3c708e40773abc4b
+  id: qda-source-525@qda-case-203
+  path: corpus/qda-case-203/525.txt
+document_outcomes: []
+id: b24416ff-1e1b-553a-a88b-078e457e2ac5
+instructions:
+  content:
+    guidelines: []
+    research_questions: []
+    version: 1
+  id: d2d09a6d-225d-5ed5-a9fa-cf08fd38d8a1
+no_findings: false
+offset_encoding: UTF-16
+version: 1

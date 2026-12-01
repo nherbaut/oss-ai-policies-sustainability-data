@@ -1,0 +1,136 @@
+annotations:
+- codes:
+  - de0ba345-0c14-5cdb-9594-d58e42f55232
+  end: 419
+  id: 9c0bac2a-54f1-48ec-8024-9ded9f3462da
+  memo: ''
+  selected_text: forbidden to contribute to Gentoo any content that has been created
+    with the assistance of Natural Language Processing artificial intelligence tools
+  start: 271
+- codes:
+  - c4e3d82e-d332-5366-a7c5-aeffdd0f9ea1
+  - 8860ce16-5aba-48be-9ab7-508038209d20
+  - 59cd055d-0579-5b0f-bfc3-af5851768b7b
+  - 2a7965ce-3d9b-5b47-844a-f61c2e16e376
+  - b5cc0904-0ce4-5526-97e7-43056a6b7b54
+  end: 547
+  id: d17330a8-9e29-4c4d-9e28-cc8f0ade164b
+  memo: catchall one sentence
+  selected_text: This motion can be revisited, should a case be made for such a tool
+    that does not pose copyright, ethical and quality concerns
+  start: 421
+- codes:
+  - 8860ce16-5aba-48be-9ab7-508038209d20
+  end: 1165
+  id: 82f6dd00-f574-4045-b447-f19f85a5c204
+  memo: ''
+  selected_text: Copyright concerns.** At this point, the regulations concerning copyright
+    of generated contents are still emerging worldwide. Using such material could
+    pose a danger of copyright violations, but it could also weaken Gentoo claims
+    to copyright and void the guarantees given by copyleft licensing
+  start: 871
+- codes:
+  - b5cc0904-0ce4-5526-97e7-43056a6b7b54
+  - 59cd055d-0579-5b0f-bfc3-af5851768b7b
+  end: 1469
+  id: 0edf5dad-26ee-4832-8cf6-ebaab16f1e9c
+  memo: lowering quality spans over several technical sus code ihmo
+  selected_text: Quality concerns.** Popular LLMs are really great at generating plausibly
+    looking, but meaningless content. They are capable of providing good assistance
+    if you are careful enough, but we can't really rely on that. At this point, they
+    pose both the risk of lowering the quality of Gentoo projects
+  start: 1173
+- codes:
+  - de0ba345-0c14-5cdb-9594-d58e42f55232
+  - f0b387f4-6129-541a-9043-08352164dfd3
+  - 9ad29276-04e2-596b-9287-e516ab1f0844
+  end: 1614
+  id: d60a871a-2f28-43c4-b64e-2f952506769a
+  memo: unfairness of the work for reviewer wrt the time used by AI contributors
+  selected_text: equiring an unfair human effort from developers and users to review
+    contributions and detect the mistakes resulting from the use of AI.
+  start: 1479
+- codes:
+  - 0bc4eca5-4666-4576-a65a-1b00d7de7e14
+  end: 1828
+  id: 2106a5ce-9b9e-4fce-8a35-c4b1087c305c
+  memo: unfair to the point that it's a copyright vliolation, albeilt not sustained
+    by proof in the policy
+  selected_text: Commercial AI projects are frequently indulging in blatant copyright
+    violations to train their models.
+  start: 1726
+- codes:
+  - c4e3d82e-d332-5366-a7c5-aeffdd0f9ea1
+  - c4eb675a-13ab-5d8b-acfc-317e62b8fc37
+  end: 1828
+  id: c9732f16-73a9-429d-8032-aca32944905e
+  memo: copyright violation is ethical concen
+  selected_text: Commercial AI projects are frequently indulging in blatant copyright
+    violations to train their models.
+  start: 1726
+- codes:
+  - ac13d4ef-5ba9-5d59-8386-2dfe9fde8745
+  - 6b9ae83f-f282-55b8-856d-55cdf1b30a8a
+  end: 1912
+  id: 1e13e85a-a8be-47d9-9865-f7ce4ddd5a6d
+  memo: energy + water
+  selected_text: Their operations are causing concerns about the huge use of energy
+    and water.
+  start: 1835
+- codes:
+  - b1dd27ee-4ada-4010-93c2-0826db0eac0d
+  - af53403e-e377-5b0c-b476-df3574e86c83
+  - f0b387f4-6129-541a-9043-08352164dfd3
+  - 09dfd6cc-1182-5f12-8636-d99aa85dbedb
+  - 59cd055d-0579-5b0f-bfc3-af5851768b7b
+  - 644db4fc-3d94-59ee-a2a7-a47d3e382582
+  end: 2032
+  id: 466181f3-7ae1-4eff-ba61-b6c7f1b4ea0c
+  memo: not really sure what employees are, i guess it's the gentoo staff. Harm is
+    not well described, i assumed its the extra workload due to IA contributions
+  selected_text: The advertising and use of AI models has caused a significant harm
+    to employees and reduction of service quality.
+  start: 1919
+- codes:
+  - 739d2c79-6df6-5e98-b5dc-8870a24927d2
+  - 95d546d7-1a28-5011-9827-135db56fcce6
+  end: 2100
+  id: e6e6cc8b-fe5b-41c3-9376-f19e94a1bfef
+  memo: not sure if the security issue targets ppl using gentoo or ppl producing gentoo
+  selected_text: LLMs have been empowering all kinds of spam and scam efforts.
+  start: 2039
+case:
+  key: qda-case-203
+  metadata:
+    attributes: []
+    caseid: 203
+    date: '2026-11-05 22:19:55'
+    memo: 'Project case for dataset entry: Gentoo
+
+      Documents grouped by dataset label; no analytical classification implied.'
+    name: Gentoo
+    owner: NicolasH
+  name: Gentoo
+codebook:
+  base: b254df4c-9bd1-5479-b4d2-468eed18f225
+  hash: 419e5b562f5a5fa61ed279759418a522bfd1d514df7fdd60574a0d9fedde40bf
+  path: codebook/coders/9609fae6-f88f-456b-bf14-e72b8db0ecc8/419e5b562f5a5fa61ed279759418a522bfd1d514df7fdd60574a0d9fedde40bf.yaml
+coder:
+  id: 9609fae6-f88f-456b-bf14-e72b8db0ecc8
+  name: NIcolas Herbaut
+created: '2026-12-01T13:56:40.134610+00:00'
+document:
+  hash: 9896193e92245e3433e874e024f02291798192f16c2b85ad78920fef438f80a4
+  id: qda-source-226@qda-case-203
+  path: corpus/qda-case-203/226.txt
+document_outcomes: []
+id: b24416ff-1e1b-553a-a88b-078e457e2ac5
+instructions:
+  content:
+    guidelines: []
+    research_questions: []
+    version: 1
+  id: d2d09a6d-225d-5ed5-a9fa-cf08fd38d8a1
+no_findings: false
+offset_encoding: UTF-16
+version: 1
