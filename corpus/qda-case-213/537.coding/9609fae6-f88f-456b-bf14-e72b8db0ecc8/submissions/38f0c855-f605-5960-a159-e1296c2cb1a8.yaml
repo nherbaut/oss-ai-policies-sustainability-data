@@ -1,0 +1,39 @@
+annotations: []
+case:
+  key: qda-case-213
+  metadata:
+    attributes: []
+    caseid: 213
+    date: '2026-11-05 22:19:55'
+    memo: 'Project case for dataset entry: KDE (page GSoC)
+
+      Documents grouped by dataset label; no analytical classification implied.'
+    name: KDE (page GSoC)
+    owner: NicolasH
+  name: KDE (page GSoC)
+codebook:
+  base: b254df4c-9bd1-5479-b4d2-468eed18f225
+  hash: 083f6df001fb7f7703fca479621d2ac65a0264df22d1dc5aebc7328552b90580
+  path: codebook/coders/9609fae6-f88f-456b-bf14-e72b8db0ecc8/083f6df001fb7f7703fca479621d2ac65a0264df22d1dc5aebc7328552b90580.yaml
+coder:
+  id: 9609fae6-f88f-456b-bf14-e72b8db0ecc8
+  name: NIcolas Herbaut
+created: '2026-12-04T13:34:54.751047+00:00'
+document:
+  hash: 7c8f93aba1d10f0301b52d9e482ffb508f9e400acc4781f20cec754f5f71dae0
+  id: qda-source-537@qda-case-213
+  path: corpus/qda-case-213/537.txt
+document_outcomes:
+- no_findings: true
+  origin: coder
+  recorded_at: '2026-12-04T13:34:48.812082+00:00'
+id: 38f0c855-f605-5960-a159-e1296c2cb1a8
+instructions:
+  content:
+    guidelines: []
+    research_questions: []
+    version: 1
+  id: d2d09a6d-225d-5ed5-a9fa-cf08fd38d8a1
+no_findings: true
+offset_encoding: UTF-16
+version: 1
