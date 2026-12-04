@@ -1,0 +1,114 @@
+annotations:
+- codes:
+  - 659cc83b-23ca-5368-8278-889841ae57f4
+  end: 21396
+  id: 93df307f-8194-48da-892a-33d635cd969d
+  memo: hesitated with maintainer health, but that's only the economica prism IMO
+  selected_text: ood use of scarce maintainer time,
+  start: 21362
+- codes:
+  - 5a065616-b081-51fa-97ba-f8f8225409ef
+  - 08c7c55a-f225-5023-9c22-83fd386c3bde
+  end: 21937
+  id: 967fcb71-2c18-4465-b223-59a674d762ea
+  memo: ''
+  selected_text: We aspire to be a welcoming community that helps new contributors
+    grow their expertise, but learning involves taking small steps, getting feedback,
+    and iterating. Passing maintainer feedback to an LLM doesn’t help anyone grow,
+    and does not sustain our community.
+  start: 21675
+- codes:
+  - 08c7c55a-f225-5023-9c22-83fd386c3bde
+  end: 24302
+  id: a86677b5-2458-4e19-a08c-83270646af01
+  memo: ''
+  selected_text: These issues are generally not urgent, and are intended to be learning
+    opportunities for new contributors to get familiar with the codebase. Whether
+    you are a newcomer or not, fully automating the process of fixing this issue squanders
+    the learning opportunity and doesn’t add much value to the project. **Using AI
+    tools to fix issues labelled as “good first issues” is forbidden**.
+  start: 23920
+- codes:
+  - 644db4fc-3d94-59ee-a2a7-a47d3e382582
+  - 659cc83b-23ca-5368-8278-889841ae57f4
+  end: 24748
+  id: 0d67f385-cb5a-479c-8ce0-dc9ccdeab980
+  memo: now they talk about both time/money and éenergy" which is borderine health,
+    but not 100% sure
+  selected_text: The reason for our “human-in-the-loop” contribution policy is that
+    processing patches, PRs, RFCs, and comments to LLVM is not free – it takes a lot
+    of maintainer time and energy to review those contributions! Sending the unreviewed
+    output of an LLM to open source project maintainers *extracts* work from them
+    in the form of design and code review, so we call this kind of contribution an
+    “extractive contribution”.
+  start: 24333
+- codes:
+  - f0b387f4-6129-541a-9043-08352164dfd3
+  - 659cc83b-23ca-5368-8278-889841ae57f4
+  end: 25980
+  id: a437277d-8d7a-4c7c-b6e8-ab885342873c
+  memo: 'time is money here '
+  selected_text: policy exists to ensure that we value and do not squander maintainer
+    time.
+  start: 25906
+- codes:
+  - 6173a999-3194-544e-b937-f80cf68a718c
+  - 5a065616-b081-51fa-97ba-f8f8225409ef
+  - 08c7c55a-f225-5023-9c22-83fd386c3bde
+  end: 26360
+  id: 43786f3e-d5dc-4a38-8488-2fecc027dc7e
+  memo: ''
+  selected_text: We want the LLVM project to be welcoming and open to aspiring compiler
+    engineers who are willing to invest time and effort to learn and grow, because
+    growing our contributor base and recruiting new maintainers helps sustain the
+    project over the long term.
+  start: 26105
+- codes:
+  - 0bc4eca5-4666-4576-a65a-1b00d7de7e14
+  - 8860ce16-5aba-48be-9ab7-508038209d20
+  end: 28626
+  id: e78668ae-bd39-4b41-8fa3-8ab3e8bb8a77
+  memo: copyright issues in both ways
+  selected_text: 'Our policy on AI tools is similar to our copyright policy: Contributors
+    are responsible for ensuring that they have the right to contribute code under
+    the terms of our license, typically meaning that either they, their employer,
+    or their collaborators hold the copyright. Using AI tools to regenerate copyrighted
+    material does not remove the copyright, and contributors are responsible for ensuring
+    that such material does not appear in their contributions. Contributions found
+    to violate this policy will be removed just like any other offending contribution.'
+  start: 28066
+case:
+  key: qda-case-68
+  metadata:
+    attributes: []
+    caseid: 68
+    date: '2026-11-05 22:19:55'
+    memo: 'Project case for dataset entry: LLVM
+
+      Documents grouped by dataset label; no analytical classification implied.'
+    name: LLVM
+    owner: NicolasH
+  name: LLVM
+codebook:
+  base: b254df4c-9bd1-5479-b4d2-468eed18f225
+  hash: 083f6df001fb7f7703fca479621d2ac65a0264df22d1dc5aebc7328552b90580
+  path: codebook/coders/9609fae6-f88f-456b-bf14-e72b8db0ecc8/083f6df001fb7f7703fca479621d2ac65a0264df22d1dc5aebc7328552b90580.yaml
+coder:
+  id: 9609fae6-f88f-456b-bf14-e72b8db0ecc8
+  name: NIcolas Herbaut
+created: '2026-12-04T13:48:15.814571+00:00'
+document:
+  hash: 91c90e7ae0870416aa181cd7455cde9d22668947169a9c2bb5fc36355c1c9291
+  id: qda-source-78@qda-case-68
+  path: corpus/qda-case-68/78.txt
+document_outcomes: []
+id: e7bc34a7-0d20-56a0-8f71-f4bcf0bfe201
+instructions:
+  content:
+    guidelines: []
+    research_questions: []
+    version: 1
+  id: d2d09a6d-225d-5ed5-a9fa-cf08fd38d8a1
+no_findings: false
+offset_encoding: UTF-16
+version: 1

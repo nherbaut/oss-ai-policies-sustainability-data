@@ -1,0 +1,39 @@
+annotations: []
+case:
+  key: qda-case-68
+  metadata:
+    attributes: []
+    caseid: 68
+    date: '2026-11-05 22:19:55'
+    memo: 'Project case for dataset entry: LLVM
+
+      Documents grouped by dataset label; no analytical classification implied.'
+    name: LLVM
+    owner: NicolasH
+  name: LLVM
+codebook:
+  base: b254df4c-9bd1-5479-b4d2-468eed18f225
+  hash: 083f6df001fb7f7703fca479621d2ac65a0264df22d1dc5aebc7328552b90580
+  path: codebook/coders/9609fae6-f88f-456b-bf14-e72b8db0ecc8/083f6df001fb7f7703fca479621d2ac65a0264df22d1dc5aebc7328552b90580.yaml
+coder:
+  id: 9609fae6-f88f-456b-bf14-e72b8db0ecc8
+  name: NIcolas Herbaut
+created: '2026-12-04T13:48:15.814571+00:00'
+document:
+  hash: 0920788b56d32999b5ed65b5115ecb371cffba2bffb819fad7cadbb2e161dafe
+  id: qda-source-390@qda-case-68
+  path: corpus/qda-case-68/390.txt
+document_outcomes:
+- no_findings: true
+  origin: coder
+  recorded_at: '2026-12-04T13:48:11.131997+00:00'
+id: e7bc34a7-0d20-56a0-8f71-f4bcf0bfe201
+instructions:
+  content:
+    guidelines: []
+    research_questions: []
+    version: 1
+  id: d2d09a6d-225d-5ed5-a9fa-cf08fd38d8a1
+no_findings: true
+offset_encoding: UTF-16
+version: 1
