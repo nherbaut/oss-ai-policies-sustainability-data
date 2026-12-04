@@ -1,7 +1,13 @@
 submissions:
-- active: true
+- active: false
   assignment_archived_at: null
   id: 72051e41-5f56-597b-bec4-5f6a84373d16
+  session_archived_at: null
+  superseded_by: 6a3c46a8-d366-53d0-867f-aace2be8222f
+  withdrawn_at: '2026-12-04T15:26:10.616418+00:00'
+- active: true
+  assignment_archived_at: null
+  id: 6a3c46a8-d366-53d0-867f-aace2be8222f
   session_archived_at: null
   superseded_by: null
   withdrawn_at: null
