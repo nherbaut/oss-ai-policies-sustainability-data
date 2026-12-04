@@ -1,0 +1,85 @@
+annotations:
+- codes:
+  - 3efc27dd-2a9e-447d-8e34-559d403fb689
+  - 08c7c55a-f225-5023-9c22-83fd386c3bde
+  end: 1086
+  id: 7e511e91-825f-4c7a-a81b-8009d519bdac
+  memo: ''
+  selected_text: However, LLMs often provide incorrect or incomplete answers, and
+    they may create a false sense of understanding.
+  start: 974
+- codes:
+  - 659cc83b-23ca-5368-8278-889841ae57f4
+  end: 3372
+  id: c8d814cf-7f3d-4b2d-a45b-64dde707eaf8
+  memo: ''
+  selected_text: While these tools can help newcomers navigate the codebase, they
+    often generate well-meaning but unhelpful submissions.
+  start: 3253
+- codes:
+  - 433bcf4a-936f-4493-84f1-ba9f5a662b3f
+  end: 3478
+  id: e26cd968-53cc-4973-99ff-84653d023dab
+  memo: ''
+  selected_text: There are also ethical and legal considerations around authorship,
+    licensing, and environmental impact.
+  start: 3375
+- codes:
+  - c4e3d82e-d332-5366-a7c5-aeffdd0f9ea1
+  end: 3397
+  id: 5917bb36-15cd-49ca-bb38-878663f42a9b
+  memo: ''
+  selected_text: ethical
+  start: 3390
+- codes:
+  - 0bc4eca5-4666-4576-a65a-1b00d7de7e14
+  - 8860ce16-5aba-48be-9ab7-508038209d20
+  end: 3452
+  id: c5d257c8-212b-4c25-95ae-7813ddb486ac
+  memo: generic but matching
+  selected_text: legal considerations around authorship, licensing,
+  start: 3402
+- codes:
+  - 5a065616-b081-51fa-97ba-f8f8225409ef
+  - 08c7c55a-f225-5023-9c22-83fd386c3bde
+  end: 3621
+  id: 56df5c4b-2831-445f-b77b-da0ebf3a816e
+  memo: ''
+  selected_text: We believe that learning to code and contributing to open source
+    are deeply human endeavors that requires curiosity, slowness, and community.
+  start: 3480
+case:
+  key: qda-case-106
+  metadata:
+    attributes: []
+    caseid: 106
+    date: '2026-11-05 22:19:55'
+    memo: 'Project case for dataset entry: processing/p5.js
+
+      Documents grouped by dataset label; no analytical classification implied.'
+    name: processing/p5.js
+    owner: NicolasH
+  name: processing/p5.js
+codebook:
+  base: b254df4c-9bd1-5479-b4d2-468eed18f225
+  hash: 7797856b33cbc25063e83fa353be319654b0fa5f6585e2da2089e76fe97eb130
+  path: codebook/coders/9609fae6-f88f-456b-bf14-e72b8db0ecc8/7797856b33cbc25063e83fa353be319654b0fa5f6585e2da2089e76fe97eb130.yaml
+coder:
+  id: 9609fae6-f88f-456b-bf14-e72b8db0ecc8
+  name: NIcolas Herbaut
+created: '2026-12-04T14:11:14.093760+00:00'
+document:
+  hash: a78a23320292e2743f38827b49b717746abc37d8be37917890de66a3f61590a9
+  id: qda-source-120@qda-case-106
+  path: corpus/qda-case-106/120.txt
+document_outcomes: []
+id: bb314f10-991d-5e86-b3e5-c4ce61d4f9ac
+instructions:
+  content:
+    guidelines: []
+    research_questions: []
+    version: 1
+  id: d2d09a6d-225d-5ed5-a9fa-cf08fd38d8a1
+no_findings: false
+offset_encoding: UTF-16
+version: 1

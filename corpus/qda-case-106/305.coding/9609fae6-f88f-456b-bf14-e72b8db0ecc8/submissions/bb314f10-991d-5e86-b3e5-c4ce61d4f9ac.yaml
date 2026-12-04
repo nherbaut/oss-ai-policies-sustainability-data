@@ -1,0 +1,61 @@
+annotations:
+- codes:
+  - 85140496-29fa-51d3-9a81-90b4baf0edad
+  - 76d2ee81-91c6-5b55-877f-a9032f1805da
+  end: 567
+  id: 2b0b5090-82c7-4060-b972-e561102dd387
+  memo: ''
+  selected_text: p5.js is a free and open-source JavaScript library for [accessible](https://p5js.org/contribute/access)
+    creative coding. It is a nurturing community, an approachable language, an exploratory
+    tool, an accessible environment, an inclusive platform, welcoming and playful
+    for artists, designers, educators, beginners, and anyone else!
+  start: 236
+- codes:
+  - 85140496-29fa-51d3-9a81-90b4baf0edad
+  - 76d2ee81-91c6-5b55-877f-a9032f1805da
+  end: 2739
+  id: da188452-99d3-4ce3-9f04-45ba9834a24c
+  memo: very subtancial detail about this type of social sus
+  selected_text: The p5.js community shares an interest in exploring the creation
+    of art and design with technology. We are a community of, and in solidarity with,
+    people from every gender identity and expression, sexual orientation, race, ethnicity,
+    language, neuro-type, size, disability, class, caste, religion, culture, subculture,
+    immigration status, age, skill level, occupation, and background. We stand in
+    solidarity with justice and liberation movements. We work to acknowledge, dismantle,
+    and prevent barriers to access p5.js code and the p5.js community.
+  start: 2191
+case:
+  key: qda-case-106
+  metadata:
+    attributes: []
+    caseid: 106
+    date: '2026-11-05 22:19:55'
+    memo: 'Project case for dataset entry: processing/p5.js
+
+      Documents grouped by dataset label; no analytical classification implied.'
+    name: processing/p5.js
+    owner: NicolasH
+  name: processing/p5.js
+codebook:
+  base: b254df4c-9bd1-5479-b4d2-468eed18f225
+  hash: 7797856b33cbc25063e83fa353be319654b0fa5f6585e2da2089e76fe97eb130
+  path: codebook/coders/9609fae6-f88f-456b-bf14-e72b8db0ecc8/7797856b33cbc25063e83fa353be319654b0fa5f6585e2da2089e76fe97eb130.yaml
+coder:
+  id: 9609fae6-f88f-456b-bf14-e72b8db0ecc8
+  name: NIcolas Herbaut
+created: '2026-12-04T14:11:14.093760+00:00'
+document:
+  hash: 1ff0c02f0c78f1ee2005c44826ec8474bed9001002d91bb5672746a83c38fc62
+  id: qda-source-305@qda-case-106
+  path: corpus/qda-case-106/305.txt
+document_outcomes: []
+id: bb314f10-991d-5e86-b3e5-c4ce61d4f9ac
+instructions:
+  content:
+    guidelines: []
+    research_questions: []
+    version: 1
+  id: d2d09a6d-225d-5ed5-a9fa-cf08fd38d8a1
+no_findings: false
+offset_encoding: UTF-16
+version: 1
